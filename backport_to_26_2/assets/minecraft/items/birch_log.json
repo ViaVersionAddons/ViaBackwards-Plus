@@ -1,18 +1,18 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 867.0,
+        "when": "minecraft:poplar_log",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/poplar_log"
         }
       },
       {
-        "threshold": 870.0,
+        "when": "minecraft:poplar_wood",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/poplar_wood"

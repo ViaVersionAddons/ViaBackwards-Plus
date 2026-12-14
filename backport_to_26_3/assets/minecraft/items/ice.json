@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "minecraft:brittle_ice",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/brittle_ice_0"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/ice"
+    }
+  }
+}

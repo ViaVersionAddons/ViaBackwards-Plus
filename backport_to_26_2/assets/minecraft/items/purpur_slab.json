@@ -1,32 +1,32 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 893.0,
+        "when": "minecraft:magenta_wool_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/magenta_wool_slab"
         }
       },
       {
-        "threshold": 901.0,
+        "when": "minecraft:purple_wool_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/purple_wool_slab"
         }
       },
       {
-        "threshold": 956.0,
+        "when": "minecraft:magenta_concrete_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/magenta_concrete_slab"
         }
       },
       {
-        "threshold": 964.0,
+        "when": "minecraft:purple_concrete_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/purple_concrete_slab"

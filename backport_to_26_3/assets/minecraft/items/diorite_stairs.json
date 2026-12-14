@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "minecraft:calcite_stairs",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/calcite_stairs"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/diorite_stairs"
+    }
+  }
+}

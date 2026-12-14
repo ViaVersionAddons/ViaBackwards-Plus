@@ -1,11 +1,11 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 922.0,
+        "when": "minecraft:orange_cushion",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/orange_cushion"

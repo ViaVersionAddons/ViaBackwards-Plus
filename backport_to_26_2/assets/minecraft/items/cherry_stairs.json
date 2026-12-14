@@ -1,18 +1,18 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 881.0,
+        "when": "minecraft:pink_wool_stairs",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/pink_wool_stairs"
         }
       },
       {
-        "threshold": 944.0,
+        "when": "minecraft:pink_concrete_stairs",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/pink_concrete_stairs"

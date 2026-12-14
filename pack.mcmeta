@@ -9,6 +9,12 @@
   "overlays": {
     "entries": [
       {
+        "directory": "backport_to_26_3",
+        "formats": {"min_inclusive": 43, "max_inclusive": 97},
+        "min_format": 43,
+        "max_format": [97, 1]
+      },
+      {
         "directory": "backport_to_26_2",
         "formats": {"min_inclusive": 43, "max_inclusive": 88},
         "min_format": 43,

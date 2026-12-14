@@ -10,6 +10,13 @@
           "type": "minecraft:model",
           "model": "minecraft:item/music_disc_tears"
         }
+      },
+      {
+        "when": "minecraft:music_disc_flurry",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/music_disc_flurry"
+        }
       }
     ],
     "fallback": {

@@ -1,11 +1,11 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 937.0,
+        "when": "minecraft:straw_bed",
         "model": {
           "type": "minecraft:composite",
           "models": [

@@ -1,18 +1,18 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 899.0,
+        "when": "minecraft:light_gray_wool_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/light_gray_wool_slab"
         }
       },
       {
-        "threshold": 962.0,
+        "when": "minecraft:light_gray_concrete_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/light_gray_concrete_slab"
