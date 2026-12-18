@@ -263,14 +263,19 @@ def format_music_disc(item_id, disc_prefix, translations, lang_code):
     """
     desc_key = f"item.minecraft.{item_id}.desc"
     desc_val = translations.get(desc_key)
+    song_name = item_id.replace("music_disc_", "")
+    song_key = f"jukebox_song.minecraft.{song_name}"
+    song_val = translations.get(song_key)
+    # 26.4+ removed item.minecraft.music_disc_*.desc upstream in favor of jukebox_song.minecraft.*
+    song_desc = desc_val or song_val
     
-    if desc_val and " - " in desc_val:
+    if song_desc and " - " in song_desc:
         artist_first = (lang_code.lower() != "en_ud")
-        track_title = desc_val.split(" - ", 1)[1 if artist_first else 0].strip()
-    elif desc_val:
-        track_title = desc_val.strip()
+        track_title = song_desc.split(" - ", 1)[1 if artist_first else 0].strip()
+    elif song_desc:
+        track_title = song_desc.strip()
     else:
-        track_title = item_id.replace("music_disc_", "").replace("_", " ").title()
+        track_title = song_name.replace("_", " ").title()
 
     full_name = f"{track_title} {disc_prefix}" if lang_code.lower() == "en_ud" else f"{disc_prefix} {track_title}"
     
@@ -278,10 +283,8 @@ def format_music_disc(item_id, disc_prefix, translations, lang_code):
     if desc_val:
         entries[desc_key] = desc_val
         
-    song_name = item_id.replace("music_disc_", "")
-    song_key = f"jukebox_song.minecraft.{song_name}"
-    if song_key in translations:
-        entries[song_key] = translations[song_key]
+    if song_val:
+        entries[song_key] = song_val
         
     return entries
 
