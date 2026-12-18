@@ -1,25 +1,25 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 871.0,
+        "when": "minecraft:red_poplar_leaves",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/red_poplar_leaves"
         }
       },
       {
-        "threshold": 872.0,
+        "when": "minecraft:orange_poplar_leaves",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/orange_poplar_leaves"
         }
       },
       {
-        "threshold": 873.0,
+        "when": "minecraft:yellow_poplar_leaves",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/yellow_poplar_leaves"

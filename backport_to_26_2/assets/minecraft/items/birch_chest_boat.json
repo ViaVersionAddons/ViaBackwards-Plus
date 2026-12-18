@@ -1,11 +1,11 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 918.0,
+        "when": "minecraft:poplar_chest_boat",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/poplar_chest_boat"

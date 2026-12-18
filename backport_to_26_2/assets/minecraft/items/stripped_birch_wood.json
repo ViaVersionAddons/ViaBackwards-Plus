@@ -1,11 +1,11 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 869.0,
+        "when": "minecraft:stripped_poplar_wood",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/stripped_poplar_wood"

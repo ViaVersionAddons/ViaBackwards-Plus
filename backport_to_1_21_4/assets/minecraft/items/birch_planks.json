@@ -10,32 +10,25 @@
           "type": "minecraft:model",
           "model": "minecraft:block/birch_shelf_inventory"
         }
+      },
+      {
+        "when": "minecraft:poplar_planks",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/poplar_planks"
+        }
+      },
+      {
+        "when": "minecraft:poplar_shelf",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/poplar_shelf_inventory"
+        }
       }
     ],
     "fallback": {
-      "type": "minecraft:range_dispatch",
-      "property": "minecraft:custom_model_data",
-      "index": 0,
-      "entries": [
-        {
-          "threshold": 865.0,
-          "model": {
-            "type": "minecraft:model",
-            "model": "minecraft:block/poplar_planks"
-          }
-        },
-        {
-          "threshold": 909.0,
-          "model": {
-            "type": "minecraft:model",
-            "model": "minecraft:block/poplar_shelf_inventory"
-          }
-        }
-      ],
-      "fallback": {
-        "type": "minecraft:model",
-        "model": "minecraft:block/birch_planks"
-      }
+      "type": "minecraft:model",
+      "model": "minecraft:block/birch_planks"
     }
   }
 }

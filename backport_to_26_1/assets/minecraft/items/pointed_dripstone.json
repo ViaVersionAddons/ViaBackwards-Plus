@@ -10,6 +10,13 @@
           "type": "minecraft:model",
           "model": "minecraft:item/sulfur_spike"
         }
+      },
+      {
+        "when": "minecraft:icicle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/icicle"
+        }
       }
     ],
     "fallback": {

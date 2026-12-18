@@ -1,116 +1,116 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 975.0,
+        "when": "minecraft:desert_village_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/desert_village_map"
         }
       },
       {
-        "threshold": 976.0,
+        "when": "minecraft:plains_village_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/plains_village_map"
         }
       },
       {
-        "threshold": 977.0,
+        "when": "minecraft:savanna_village_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/savanna_village_map"
         }
       },
       {
-        "threshold": 978.0,
+        "when": "minecraft:snowy_village_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/snowy_village_map"
         }
       },
       {
-        "threshold": 979.0,
+        "when": "minecraft:taiga_village_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/taiga_village_map"
         }
       },
       {
-        "threshold": 980.0,
+        "when": "minecraft:buried_treasure_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/buried_treasure_map"
         }
       },
       {
-        "threshold": 983.0,
+        "when": "minecraft:desert_pyramid_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/desert_pyramid_map"
         }
       },
       {
-        "threshold": 985.0,
+        "when": "minecraft:warm_ocean_ruins_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/warm_ocean_ruins_map"
         }
       },
       {
-        "threshold": 986.0,
+        "when": "minecraft:buried_ancient_city_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/buried_ancient_city_map"
         }
       },
       {
-        "threshold": 987.0,
+        "when": "minecraft:buried_mineshaft_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/buried_mineshaft_map"
         }
       },
       {
-        "threshold": 988.0,
+        "when": "minecraft:abandoned_camp_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/abandoned_camp_map"
         }
       },
       {
-        "threshold": 989.0,
+        "when": "minecraft:ocean_monument_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/ocean_monument_map"
         }
       },
       {
-        "threshold": 990.0,
+        "when": "minecraft:woodland_mansion_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/woodland_mansion_map"
         }
       },
       {
-        "threshold": 991.0,
+        "when": "minecraft:buried_trial_chambers_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/buried_trial_chambers_map"
         }
       },
       {
-        "threshold": 992.0,
+        "when": "minecraft:jungle_pyramid_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/jungle_pyramid_map"
         }
       },
       {
-        "threshold": 993.0,
+        "when": "minecraft:swamp_hut_map",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/swamp_hut_map"

@@ -1,18 +1,18 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 884.0,
+        "when": "minecraft:cyan_wool_stairs",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/cyan_wool_stairs"
         }
       },
       {
-        "threshold": 947.0,
+        "when": "minecraft:cyan_concrete_stairs",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/cyan_concrete_stairs"

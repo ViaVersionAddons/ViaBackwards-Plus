@@ -1,18 +1,18 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 892.0,
+        "when": "minecraft:orange_wool_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/orange_wool_slab"
         }
       },
       {
-        "threshold": 955.0,
+        "when": "minecraft:orange_concrete_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/orange_concrete_slab"

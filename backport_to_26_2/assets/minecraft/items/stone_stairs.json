@@ -1,18 +1,18 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 883.0,
+        "when": "minecraft:light_gray_wool_stairs",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/light_gray_wool_stairs"
         }
       },
       {
-        "threshold": 946.0,
+        "when": "minecraft:light_gray_concrete_stairs",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/light_gray_concrete_stairs"

@@ -1,21 +1,28 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
+    "type": "minecraft:select",
     "property": "minecraft:custom_model_data",
     "index": 0,
-    "entries": [
+    "cases": [
       {
-        "threshold": 891.0,
+        "when": "minecraft:white_wool_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/white_wool_slab"
         }
       },
       {
-        "threshold": 954.0,
+        "when": "minecraft:white_concrete_slab",
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:block/white_concrete_slab"
+        }
+      },
+      {
+        "when": "minecraft:polished_calcite_brick_slab",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/polished_calcite_brick_slab"
         }
       }
     ],
