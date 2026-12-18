@@ -11,6 +11,30 @@
     {
       "predicate": {
         "nbt": {
+          "VB|Protocol1_20_3To1_20_5|id": 1295
+        }
+      },
+      "model": "item/guster_pottery_sherd"
+    },
+    {
+      "predicate": {
+        "nbt": {
+          "VB|Protocol1_20_3To1_20_5|id": 1303
+        }
+      },
+      "model": "item/scrape_pottery_sherd"
+    },
+    {
+      "predicate": {
+        "nbt": {
+          "VB|Protocol1_20_3To1_20_5|id": 1293
+        }
+      },
+      "model": "item/flow_pottery_sherd"
+    },
+    {
+      "predicate": {
+        "nbt": {
           "VB|Protocol1_19_4To1_19_3|id": 1224
         }
       },
@@ -179,14 +203,6 @@
     {
       "predicate": {
         "nbt": {
-          "VB|Protocol1_20_3To1_20_5|id": 1295
-        }
-      },
-      "model": "item/guster_pottery_sherd"
-    },
-    {
-      "predicate": {
-        "nbt": {
           "VB|Protocol1_20_5To1_20_3|id": 1303
         }
       },
@@ -195,23 +211,7 @@
     {
       "predicate": {
         "nbt": {
-          "VB|Protocol1_20_3To1_20_5|id": 1303
-        }
-      },
-      "model": "item/scrape_pottery_sherd"
-    },
-    {
-      "predicate": {
-        "nbt": {
           "VB|Protocol1_20_5To1_20_3|id": 1293
-        }
-      },
-      "model": "item/flow_pottery_sherd"
-    },
-    {
-      "predicate": {
-        "nbt": {
-          "VB|Protocol1_20_3To1_20_5|id": 1293
         }
       },
       "model": "item/flow_pottery_sherd"
