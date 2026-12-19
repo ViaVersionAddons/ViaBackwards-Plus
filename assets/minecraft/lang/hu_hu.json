@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Tarka erdő",
+    "biome.minecraft.ice_caves": "Jégbarlangok",
     "biome.minecraft.sulfur_caves": "Kénbarlangok",
     "vb.item.abandoned_camp_map": "Elhagyatott tábor térképe",
     "vb.item.acacia_shelf": "Akáciafa polc",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Tesztbábu",
     "vb.entity.nautilus": "Nautilusz",
     "vb.entity.parched": "Perzselt",
+    "vb.entity.poplar_boat": "Nyárfa csónak",
+    "vb.entity.poplar_chest_boat": "Nyárfa csónak ládával",
     "vb.entity.splash_potion": "Robbanó bájital",
     "vb.entity.sulfur_cube": "Kénkocka",
     "vb.entity.zombie_nautilus": "Zautilusz"

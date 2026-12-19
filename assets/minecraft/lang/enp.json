@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Dappled Woods",
+    "biome.minecraft.ice_caves": "Ice Shraves",
     "biome.minecraft.sulfur_caves": "Brimstone Shraves",
     "vb.item.abandoned_camp_map": "Forsaken Atstall Draft",
     "vb.item.acacia_shelf": "Wattle Shelf",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Anlikeness",
     "vb.entity.nautilus": "Shipperfish",
     "vb.entity.parched": "Seared",
+    "vb.entity.poplar_boat": "Aspen Boat",
+    "vb.entity.poplar_chest_boat": "Aspen Boat with Chest",
     "vb.entity.splash_potion": "Splash Lib",
     "vb.entity.sulfur_cube": "Brimstone Slime",
     "vb.entity.zombie_nautilus": "Lich Shipperfish"

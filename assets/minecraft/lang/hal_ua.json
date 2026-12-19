@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Барвистий лїс",
+    "biome.minecraft.ice_caves": "Ледєні печери",
     "biome.minecraft.sulfur_caves": "Сїркові печери",
     "vb.item.abandoned_camp_map": "Мапа залишеного табора",
     "vb.item.acacia_shelf": "Терностручова полицє",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Манекен",
     "vb.entity.nautilus": "Кораблик",
     "vb.entity.parched": "Пустиник",
+    "vb.entity.poplar_boat": "Тополевий човен",
+    "vb.entity.poplar_chest_boat": "Тополевий човен з куфром",
     "vb.entity.splash_potion": "Метальний зварок",
     "vb.entity.sulfur_cube": "Сїрковец",
     "vb.entity.zombie_nautilus": "Кораблик-мрец"

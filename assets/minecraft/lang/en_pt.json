@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Dappled forest",
+    "biome.minecraft.ice_caves": "Frost caverns",
     "biome.minecraft.sulfur_caves": "Sulphur Caverns",
     "vb.item.abandoned_camp_map": "Abandoned Camp Map",
     "vb.item.acacia_shelf": "Rack o' acacia",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Mannequin",
     "vb.entity.nautilus": "Sea beast",
     "vb.entity.parched": "Dried bag o' bones",
+    "vb.entity.poplar_boat": "Poplar Boat",
+    "vb.entity.poplar_chest_boat": "Poplar Boat with Chest",
     "vb.entity.splash_potion": "Grenade",
     "vb.entity.sulfur_cube": "Sulphur Cube",
     "vb.entity.zombie_nautilus": "Undead sea beast"

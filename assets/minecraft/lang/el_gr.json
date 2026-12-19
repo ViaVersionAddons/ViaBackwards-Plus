@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Σάρα Μπόουβινγκ",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Πολύχρωμο Δάσος",
+    "biome.minecraft.ice_caves": "Σπηλιές Πάγου",
     "biome.minecraft.sulfur_caves": "Σπηλιές Θείου",
     "vb.item.abandoned_camp_map": "Χάρτης Εγκαταλελειμμένης Κατασκήνωσης",
     "vb.item.acacia_shelf": "Ράφι Ακακίας",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Μανεκέν",
     "vb.entity.nautilus": "Ναυτίλος",
     "vb.entity.parched": "Αφυδατωμένος",
+    "vb.entity.poplar_boat": "Βάρκα Λεύκας",
+    "vb.entity.poplar_chest_boat": "Βάρκα Λεύκας με Σεντούκι",
     "vb.entity.splash_potion": "Φίλτρο Πιτσιλιάς",
     "vb.entity.sulfur_cube": "Γλίτσα Θείου",
     "vb.entity.zombie_nautilus": "Ναυτίλος Ζόμπι"

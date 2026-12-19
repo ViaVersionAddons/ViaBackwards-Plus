@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "ป่าแสงรำไร",
+    "biome.minecraft.ice_caves": "ถ้ำน้ำแข็ง",
     "biome.minecraft.sulfur_caves": "ถ้ำกำมะถัน",
     "vb.item.abandoned_camp_map": "แผนที่แคมป์ร้าง",
     "vb.item.acacia_shelf": "ชั้นวางไม้อะเคเซีย",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "หุ่นจำลอง",
     "vb.entity.nautilus": "หอยงวงช้าง",
     "vb.entity.parched": "โครงกระดูกทะเลทราย",
+    "vb.entity.poplar_boat": "เรือไม้พอปลาร์",
+    "vb.entity.poplar_chest_boat": "เรือไม้พอปลาร์พร้อมหีบ",
     "vb.entity.splash_potion": "น้ำยาแบบปา",
     "vb.entity.sulfur_cube": "สไลม์กำมะถัน",
     "vb.entity.zombie_nautilus": "หอยงวงช้างซอมบี้"

@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Flekkóttur Skógur",
+    "biome.minecraft.ice_caves": "Ísholur",
     "biome.minecraft.sulfur_caves": "Svávulholur",
     "vb.item.abandoned_camp_map": "Kort yvir ein yvirgivnan tjaldstað",
     "vb.item.acacia_shelf": "Mimosuhill",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Útstillingardukka",
     "vb.entity.nautilus": "Skiparaskel",
     "vb.entity.parched": "Uppturkaður",
+    "vb.entity.poplar_boat": "Asparbátur",
+    "vb.entity.poplar_chest_boat": "Asparbátur við kistu",
     "vb.entity.splash_potion": "Dýggjudrykkur",
     "vb.entity.sulfur_cube": "Svávulkubbi",
     "vb.entity.zombie_nautilus": "Deydningarskiparaskel"

@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Populierenbos",
+    "biome.minecraft.ice_caves": "IJsgrotten",
     "biome.minecraft.sulfur_caves": "Zwavelgrotten",
     "vb.item.abandoned_camp_map": "Kaart met verlaten kamp",
     "vb.item.acacia_shelf": "Acaciahouten schap",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Mannequin",
     "vb.entity.nautilus": "Nautilus",
     "vb.entity.parched": "Zoor",
+    "vb.entity.poplar_boat": "Populierenhouten boot",
+    "vb.entity.poplar_chest_boat": "Populierenhouten boot met kist",
     "vb.entity.splash_potion": "Spattende drank",
     "vb.entity.sulfur_cube": "Zwavelkubus",
     "vb.entity.zombie_nautilus": "Zombienautilus"

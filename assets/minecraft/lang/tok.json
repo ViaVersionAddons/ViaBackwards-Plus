@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "soweli Teni",
     "painting.minecraft.dennis.author": "jan Sarah Boeving",
+    "painting.minecraft.dennis.title": "soweli Teni",
     "biome.minecraft.dappled_forest": "ma kasi loje",
+    "biome.minecraft.ice_caves": "lupa pi kiwen lete",
     "biome.minecraft.sulfur_caves": "lupa pi kiwen jaki",
     "vb.item.abandoned_camp_map": "sitelen pi tomo  majuna",
     "vb.item.acacia_shelf": "poki sinpin pi kasi seli",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "jan pi kon ala",
     "vb.entity.nautilus": "kala sike",
     "vb.entity.parched": "jan palisa seli",
+    "vb.entity.poplar_boat": "ilo tawa telo pi kasi loje",
+    "vb.entity.poplar_chest_boat": "poki lon ilo tawa telo pi kasi loje",
     "vb.entity.splash_potion": "telo wawa pana",
     "vb.entity.sulfur_cube": "leko ko jaki",
     "vb.entity.zombie_nautilus": "kala sike moli"

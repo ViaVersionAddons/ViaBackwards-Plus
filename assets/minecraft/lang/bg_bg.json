@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Денис",
     "painting.minecraft.dennis.author": "Сара Боевинг",
+    "painting.minecraft.dennis.title": "Денис",
     "biome.minecraft.dappled_forest": "Шарена Гора",
+    "biome.minecraft.ice_caves": "Ледени пещери",
     "biome.minecraft.sulfur_caves": "Сулфадни пещери",
     "vb.item.abandoned_camp_map": "Карта на изоставен лагер",
     "vb.item.acacia_shelf": "Акациев рафт",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Манекен",
     "vb.entity.nautilus": "Наутилус",
     "vb.entity.parched": "Пресъхнал скелет",
+    "vb.entity.poplar_boat": "Тополова лодка",
+    "vb.entity.poplar_chest_boat": "Тополова лодка със сандък",
     "vb.entity.splash_potion": "Разплискваща се отвара",
     "vb.entity.sulfur_cube": "Сулфаден Куб",
     "vb.entity.zombie_nautilus": "Наутилус зомби"

@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "𐌳𐌰𐌹𐌽𐌹𐍃",
     "painting.minecraft.dennis.author": "𐍃𐌰𐍂𐌰 𐌱𐌰𐌹𐍅𐍅𐌹𐌲𐌲",
+    "painting.minecraft.dennis.title": "𐌳𐌰𐌹𐌽𐌹𐍃",
     "biome.minecraft.dappled_forest": "𐌰𐍃𐍀𐌰𐍅𐌹𐌻𐌳𐌿𐍃",
+    "biome.minecraft.ice_caves": "𐌴𐌹𐍃𐌰𐌷𐌿𐌻𐌿𐌽𐌳𐌾𐍉𐍃",
     "biome.minecraft.sulfur_caves": "𐌷𐌿𐌻𐌿𐌽𐌳𐌾𐍉𐍃 𐍃𐍅𐌹𐌱𐌻𐌹𐍃",
     "vb.item.abandoned_camp_map": "𐌺𐌰𐍂𐍄𐌰 𐌱𐌹𐌱𐌰𐌿𐍂𐌲𐌴𐌹𐌽𐌰𐌹𐍃 𐌱𐌹𐌻𐌹𐌸𐌰𐌽𐌰𐌹𐌶𐍉𐍃",
     "vb.item.acacia_shelf": "𐍃𐌺𐌹𐌻𐌱𐌾𐍉 𐌰𐌺𐌰𐌺𐌴𐌹𐌽𐌰",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "𐌼𐌰𐌽𐌽𐌹𐌻𐌰",
     "vb.entity.nautilus": "𐍃𐌺𐌰𐌻𐌾𐌰𐌺𐌿𐌳𐌹𐌻𐍉",
     "vb.entity.parched": "𐌸𐌰𐌿𐍂𐍃𐌰𐌽𐍃",
+    "vb.entity.poplar_boat": "𐍃𐌺𐌹𐍀 𐌰𐍃𐍀𐍉𐍃",
+    "vb.entity.poplar_chest_boat": "𐍃𐌺𐌹𐍀 𐌰𐍃𐍀𐍉𐍃 𐌼𐌹𐌸 𐌰𐍂𐌺𐌰𐌹",
     "vb.entity.splash_potion": "𐍅𐌰𐌿𐍂𐍀𐌰𐌽 𐌻𐌿𐌱𐌹",
     "vb.entity.sulfur_cube": "𐌺𐌿𐌱𐌿𐍃 𐍃𐍅𐌹𐌱𐌻𐌹𐍃",
     "vb.entity.zombie_nautilus": "𐌶𐌿𐌼𐌱𐌾𐌰𐍃𐌺𐌰𐌻𐌾𐌰𐌺𐌿𐌳𐌹𐌻𐍉"

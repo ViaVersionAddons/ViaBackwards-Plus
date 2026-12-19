@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Coedwig Brith",
+    "biome.minecraft.ice_caves": "Ogofeydd Rhew",
     "biome.minecraft.sulfur_caves": "Ogofeydd Sylffwr",
     "vb.item.abandoned_camp_map": "Map Gwersyll Segur",
     "vb.item.acacia_shelf": "Silff Acasia",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Model",
     "vb.entity.nautilus": "Nawtilws",
     "vb.entity.parched": "Sychedig",
+    "vb.entity.poplar_boat": "Cwch Poplys",
+    "vb.entity.poplar_chest_boat": "Cwch Poplys â Chist",
     "vb.entity.splash_potion": "Diod Tasgu",
     "vb.entity.sulfur_cube": "Ciwb Sylffwr",
     "vb.entity.zombie_nautilus": "Nawtilws Sombi"

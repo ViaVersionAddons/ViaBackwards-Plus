@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Pstrokaty las",
+    "biome.minecraft.ice_caves": "Jaskinie lodowe",
     "biome.minecraft.sulfur_caves": "Jaskinie siarkowe",
     "vb.item.abandoned_camp_map": "Mapa do opuszczonego obozowiska",
     "vb.item.acacia_shelf": "Akacjowa półka",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manekin",
     "vb.entity.nautilus": "Łodzik",
     "vb.entity.parched": "Oschlak",
+    "vb.entity.poplar_boat": "Topolowa łódka",
+    "vb.entity.poplar_chest_boat": "Topolowa łódka ze skrzynią",
     "vb.entity.splash_potion": "Mikstura miotana",
     "vb.entity.sulfur_cube": "Kostka siarki",
     "vb.entity.zombie_nautilus": "Łodzik-zombie"

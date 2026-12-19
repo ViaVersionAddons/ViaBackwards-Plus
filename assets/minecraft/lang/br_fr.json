@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Koadeg rous",
+    "biome.minecraft.ice_caves": "Mougevioù skornet",
     "biome.minecraft.sulfur_caves": "Mougevioù soufr",
     "vb.item.abandoned_camp_map": "Kartenn ar c'hamp dilezet",
     "vb.item.acacia_shelf": "Stalenn gasia",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Merc'hodenn",
     "vb.entity.nautilus": "Naotil",
     "vb.entity.parched": "Balzamegenn",
+    "vb.entity.poplar_boat": "Bag pupli",
+    "vb.entity.poplar_chest_boat": "Bag pupli gant ur c'houfr",
     "vb.entity.splash_potion": "Braoued da deurel",
     "vb.entity.sulfur_cube": "Kub soufr",
     "vb.entity.zombie_nautilus": "Naotil zombi"

@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "斑駁森林",
+    "biome.minecraft.ice_caves": "寒冰洞穴",
     "biome.minecraft.sulfur_caves": "硫磺洞穴",
     "vb.item.abandoned_camp_map": "廢棄營地地圖",
     "vb.item.acacia_shelf": "相思木置物架",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "玩家模型",
     "vb.entity.nautilus": "鸚鵡螺",
     "vb.entity.parched": "旱骨",
+    "vb.entity.poplar_boat": "楊木船",
+    "vb.entity.poplar_chest_boat": "儲物箱楊木船",
     "vb.entity.splash_potion": "飛濺藥水",
     "vb.entity.sulfur_cube": "硫磺史萊姆",
     "vb.entity.zombie_nautilus": "喪屍鸚鵡螺"

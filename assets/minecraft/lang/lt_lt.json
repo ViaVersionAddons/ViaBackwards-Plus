@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Denis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Denis",
     "biome.minecraft.dappled_forest": "Margasis miškas",
+    "biome.minecraft.ice_caves": "Ledo urvai",
     "biome.minecraft.sulfur_caves": "Sieros urvai",
     "vb.item.abandoned_camp_map": "Apleistos stovyklos žemėlapis",
     "vb.item.acacia_shelf": "Akacijos lentyna",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manekenas",
     "vb.entity.nautilus": "Nautilas",
     "vb.entity.parched": "Trošklys",
+    "vb.entity.poplar_boat": "Tuopo valtis",
+    "vb.entity.poplar_chest_boat": "Tuopo valtis su skrynia",
     "vb.entity.splash_potion": "Mėtomas eliksyras",
     "vb.entity.sulfur_cube": "Sieros kubas",
     "vb.entity.zombie_nautilus": "Zombis nautilas"

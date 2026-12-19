@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Dappled Forest",
+    "biome.minecraft.ice_caves": "बर्फीली गुफ़ाएं",
     "biome.minecraft.sulfur_caves": "गंधक की गुफाएँ",
     "vb.item.abandoned_camp_map": "Abandoned Camp Map",
     "vb.item.acacia_shelf": "बबूल की शेल्फ",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Mannequin",
     "vb.entity.nautilus": "Nautilus",
     "vb.entity.parched": "Parched",
+    "vb.entity.poplar_boat": "चिनार की नाव",
+    "vb.entity.poplar_chest_boat": "चिनार की बक्से वाली नाव",
     "vb.entity.splash_potion": "छाप औषधि",
     "vb.entity.sulfur_cube": "Sulfur Cube",
     "vb.entity.zombie_nautilus": "Zombie Nautilus"

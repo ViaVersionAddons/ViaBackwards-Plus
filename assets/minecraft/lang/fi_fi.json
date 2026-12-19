@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Kirjava metsä",
+    "biome.minecraft.ice_caves": "Jääluolat",
     "biome.minecraft.sulfur_caves": "Rikkiluolat",
     "vb.item.abandoned_camp_map": "Hylätyn leirin kartta",
     "vb.item.acacia_shelf": "Akaasiahylly",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Mannekiini",
     "vb.entity.nautilus": "Helmivene",
     "vb.entity.parched": "Kuivahtanut",
+    "vb.entity.poplar_boat": "Haapavene",
+    "vb.entity.poplar_chest_boat": "Haapavene arkulla",
     "vb.entity.splash_potion": "Roiskahtava taikajuoma",
     "vb.entity.sulfur_cube": "Rikkikuutio",
     "vb.entity.zombie_nautilus": "Zombihelmivene"

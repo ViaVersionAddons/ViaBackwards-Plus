@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Pestry lěs",
+    "biome.minecraft.ice_caves": "Leděne jamy",
     "biome.minecraft.sulfur_caves": "Sěrne jamy",
     "vb.item.abandoned_camp_map": "Mapa k opuščenomu taboru",
     "vb.item.acacia_shelf": "Akacova polica",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Kukla",
     "vb.entity.nautilus": "Nautilus",
     "vb.entity.parched": "Parched",
+    "vb.entity.poplar_boat": "Topolova lodka",
+    "vb.entity.poplar_chest_boat": "Topolova lodka so skrinjeju",
     "vb.entity.splash_potion": "Metany magičny napitok",
     "vb.entity.sulfur_cube": "Kostka sěry",
     "vb.entity.zombie_nautilus": "Nautilus zombi"

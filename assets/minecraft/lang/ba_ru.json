@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Деннис",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Деннис",
     "biome.minecraft.dappled_forest": "Сыбар урман",
+    "biome.minecraft.ice_caves": "Боҙ мәмерйәләре",
     "biome.minecraft.sulfur_caves": "Көкөрт мәмерйәләре",
     "vb.item.abandoned_camp_map": "Ташландыҡ лагерь картаһы",
     "vb.item.acacia_shelf": "Сәрүәр кәштә",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Манекен",
     "vb.entity.nautilus": "Наутилус",
     "vb.entity.parched": "Ҡороған",
+    "vb.entity.poplar_boat": "Тирәк кәмә",
+    "vb.entity.poplar_chest_boat": "Һандыҡлы тирәк кәмә",
     "vb.entity.splash_potion": "Шартлаулы төнәтмә",
     "vb.entity.sulfur_cube": "Көкөрт кубы",
     "vb.entity.zombie_nautilus": "Зомби наутилус"

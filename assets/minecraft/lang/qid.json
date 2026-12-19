@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Hoetan bertelau",
+    "biome.minecraft.ice_caves": "Goea ijs",
     "biome.minecraft.sulfur_caves": "Goea belerang",
     "vb.item.abandoned_camp_map": "Peta kemah telantar",
     "vb.item.acacia_shelf": "Rak pilang",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manekén",
     "vb.entity.nautilus": "Genggeng",
     "vb.entity.parched": "Kerontang",
+    "vb.entity.poplar_boat": "Perahoe populier",
+    "vb.entity.poplar_chest_boat": "Perahoe populier dengan peti",
     "vb.entity.splash_potion": "Ramoean tjiprat",
     "vb.entity.sulfur_cube": "Dadoe belerang",
     "vb.entity.zombie_nautilus": "Genggeng zombi"

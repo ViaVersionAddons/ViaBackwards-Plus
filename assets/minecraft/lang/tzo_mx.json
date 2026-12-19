@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Butum te'tik",
+    "biome.minecraft.ice_caves": "Taiv ch'enetik",
     "biome.minecraft.sulfur_caves": "Sulpurotikal ch'enetik",
     "vb.item.abandoned_camp_map": "Mapa ta komtsanbil kampamento",
     "vb.item.acacia_shelf": "Repisa ta akasia",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Maniki",
     "vb.entity.nautilus": "Navtilo",
     "vb.entity.parched": "Jtakijel",
+    "vb.entity.poplar_boat": "Varko ta alamo",
+    "vb.entity.poplar_chest_boat": "Varko ta alamo xchi'uk kaxa",
     "vb.entity.splash_potion": "Jtenbail poxil",
     "vb.entity.sulfur_cube": "Sulpuro simchon",
     "vb.entity.zombie_nautilus": "Chamem navtilo"

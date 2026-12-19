@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "دينيس",
     "painting.minecraft.dennis.author": "سارة بوفينج",
+    "painting.minecraft.dennis.title": "دينيس",
     "biome.minecraft.dappled_forest": "غابة المنقطة",
+    "biome.minecraft.ice_caves": "كهوف الجليد",
     "biome.minecraft.sulfur_caves": "كهوف كبريتية",
     "vb.item.abandoned_camp_map": "خريطة مخيم مهجور",
     "vb.item.acacia_shelf": "رف السنط",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "دمية",
     "vb.entity.nautilus": "نوتي",
     "vb.entity.parched": "جاف",
+    "vb.entity.poplar_boat": "قارب الحور",
+    "vb.entity.poplar_chest_boat": "قارب الحور بصندوق",
     "vb.entity.splash_potion": "جرعة رش",
     "vb.entity.sulfur_cube": "مكعب الكبريت",
     "vb.entity.zombie_nautilus": "نوتي زومبي"

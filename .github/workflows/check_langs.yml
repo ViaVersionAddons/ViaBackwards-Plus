@@ -1,0 +1,71 @@
+name: Check Translation Files
+
+on:
+  pull_request:
+    paths:
+      - 'pack.mcmeta'
+      - 'backport_to_*/**'
+      - 'assets/minecraft/lang/**'
+      - '.github/scripts/generate_langs.py'
+
+jobs:
+  check-langs:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Checkout ViaVersion/Mappings repository
+        uses: actions/checkout@v7
+        with:
+          repository: 'ViaVersion/Mappings'
+          path: 'Mappings'
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Run Lang Generator Script
+        env:
+          MAPPINGS_DIR: ${{ github.workspace }}/Mappings/mappings
+        run: python .github/scripts/generate_langs.py --min-version "1.21.4"
+
+      - name: Verify translations are up to date
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          changed_files="$(git status --porcelain assets/minecraft/lang)"
+          if [ -z "$changed_files" ]; then
+            echo "Translation files are up to date."
+            exit 0
+          fi
+
+          changed_count="$(printf '%s\n' "$changed_files" | wc -l | tr -d ' ')"
+          echo "::warning::Translation files are out of date ($changed_count files). Run the 'Generate Translation Files' workflow against '$HEAD_REF'."
+
+          {
+            echo "### Translation files are out of date"
+            echo ""
+            echo "Running \`generate_langs.py\` changed **$changed_count** file(s) in \`assets/minecraft/lang/\`."
+            echo ""
+            echo "No files were modified on your branch. To update them, run **Actions → Generate Translation Files** with **Use workflow from** set to \`$HEAD_REF\`, or run:"
+            echo ""
+            echo '```sh'
+            echo "gh workflow run generate_langs.yml --ref $HEAD_REF"
+            echo '```'
+            en_diff="$(git diff -- assets/minecraft/lang/en_us.json)"
+            if [ -n "$en_diff" ]; then
+              echo ""
+              echo "#### \`en_us.json\` diff"
+              echo ""
+              echo '```diff'
+              printf '%s\n' "$en_diff"
+              echo '```'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          exit 1
