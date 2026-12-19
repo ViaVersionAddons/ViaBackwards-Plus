@@ -1,0 +1,88 @@
+name: Check Release Game Versions
+
+on:
+  pull_request:
+    paths:
+      - 'pack.mcmeta'
+      - '.github/workflows/release.yml'
+      - '.github/workflows/check_release_versions.yml'
+
+jobs:
+  check-release-versions:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Verify release.yml covers pack.mcmeta overlays
+        run: |
+          python - <<'EOF'
+          import json
+          import os
+          import re
+          import sys
+          from pathlib import Path
+
+          def parse_version(text):
+              return tuple(int(part) for part in text.split('.'))
+
+          pack_meta = json.loads(Path('pack.mcmeta').read_text(encoding='utf-8'))
+          overlays = []
+          for entry in pack_meta.get('overlays', {}).get('entries', []):
+              directory = entry.get('directory', '')
+              match = re.match(r'^backport_to_(\d+(?:_\d+)+)$', directory)
+              if match:
+                  version_str = match.group(1).replace('_', '.')
+                  overlays.append((parse_version(version_str), version_str, directory))
+
+          if not overlays:
+              print('No backport_to_* overlays found in pack.mcmeta.')
+              sys.exit(0)
+
+          overlay_tuple, overlay_ver, overlay_dir = max(overlays, key=lambda item: item[0])
+
+          release_text = Path('.github/workflows/release.yml').read_text(encoding='utf-8')
+          section_match = re.search(r'(?m)^  release-v2:\s*$(.*)', release_text, re.DOTALL)
+          if not section_match:
+              print('::error file=.github/workflows/release.yml::Could not find release-v2 job.')
+              sys.exit(1)
+
+          version_match = re.search(
+              r'''game-versions:\s*["']?\[[^,\]]+,\s*([^\]]+)\]["']?''',
+              section_match.group(1),
+          )
+          if not version_match:
+              print('::error file=.github/workflows/release.yml::Could not find game-versions range in release-v2.')
+              sys.exit(1)
+
+          release_max_str = version_match.group(1).strip()
+          release_max_tuple = parse_version(release_max_str)
+
+          if release_max_tuple < overlay_tuple:
+              message = (
+                  f'release-v2 game-versions max ({release_max_str}) is older than '
+                  f'pack.mcmeta overlay {overlay_dir} ({overlay_ver}). '
+                  f'Update game-versions in .github/workflows/release.yml before publishing.'
+              )
+              print(f'::warning file=.github/workflows/release.yml::{message}')
+
+              summary_path = os.environ.get('GITHUB_STEP_SUMMARY')
+              if summary_path:
+                  with open(summary_path, 'a', encoding='utf-8') as summary:
+                      summary.write(
+                          '### Release game-versions is behind pack.mcmeta\n\n'
+                          f'{message}\n\n'
+                          f'Explicit patch versions (for example `26.4.1` when the overlay is `backport_to_26_4`) are allowed.\n'
+                      )
+              sys.exit(1)
+
+          print(f'OK: release-v2 game-versions max ({release_max_str}) covers {overlay_dir} ({overlay_ver}).')
+          EOF

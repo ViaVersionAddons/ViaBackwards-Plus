@@ -61,6 +61,67 @@ def resolve_mappings_dir(custom_path=None):
     print(f"Defaulting to mappings path candidate: {candidates[0]}")
     return candidates[0]
 
+def parse_materials(materials_dict):
+    """Parses diff 'materials' entries, sorted longest-match-first."""
+    parsed = []
+    for name, value in materials_dict.items():
+        if isinstance(value, str):
+            to_val = value
+            replaced_words = {}
+        else:
+            to_val = value.get("to")
+            replaced_words = value.get("words", {})
+        if not name or not to_val:
+            continue
+        parsed.append((name.split("_"), to_val, replaced_words))
+    parsed.sort(key=lambda entry: len(entry[0]), reverse=True)
+    return parsed
+
+def swap_material(identifier, parsed_materials):
+    """Applies whole-word material swaps matching ViaVersion/Mappings MaterialSwaps."""
+    base = identifier.split('[', 1)[0]
+    words = []
+    separators = []
+    start = 0
+    for i, ch in enumerate(base):
+        if ch in ('_', '.', '/', ':'):
+            words.append(base[start:i])
+            separators.append(ch)
+            start = i + 1
+    words.append(base[start:])
+
+    match = None
+    for mat_words, to_val, replaced_words in parsed_materials:
+        if match is not None and len(mat_words) < len(match[0]):
+            break
+        m_len = len(mat_words)
+        found = any(words[i:i + m_len] == mat_words for i in range(len(words) - m_len + 1))
+        if not found:
+            continue
+        if match is not None:
+            return None  # Ambiguous
+        match = (mat_words, to_val, replaced_words)
+
+    if match is None:
+        return None
+
+    mat_words, to_val, replaced_words = match
+    m_len = len(mat_words)
+    out = []
+    i = 0
+    n_words = len(words)
+    while i < n_words:
+        if i <= n_words - m_len and words[i:i + m_len] == mat_words:
+            out.append(to_val)
+            i += m_len
+        else:
+            w = words[i]
+            out.append(replaced_words.get(w, w))
+            i += 1
+        if i < n_words:
+            out.append(separators[i - 1])
+    return "".join(out)
+
 # ==========================================
 # Phase A: Discovering Backported Assets
 # ==========================================
@@ -130,8 +191,31 @@ def discover_backported_ids(mappings_dir, min_ver_str, max_ver_str):
                         item_ids.add(k_clean)
                         
                     # Extract entities
-                    for k in data.get("entities", {}).keys():
-                        entity_ids.add(k)
+                    diff_entities = set(data.get("entities", {}).keys())
+                    entity_ids.update(diff_entities)
+
+                    # Expand materials swaps against full version registries for entities
+                    # not listed explicitly under diff["entities"] (e.g. poplar_boat -> birch_boat)
+                    from_file = mappings_dir / f"mapping-{v_from_str}.json"
+                    to_file = mappings_dir / f"mapping-{v_to_str}.json"
+                    if from_file.exists() and to_file.exists():
+                        with open(from_file, 'r', encoding='utf-8') as ff:
+                            from_entities = json.load(ff).get("entities", [])
+                        with open(to_file, 'r', encoding='utf-8') as tf:
+                            to_entities = set(json.load(tf).get("entities", []))
+
+                        materials_dict = data.get("materials")
+                        if materials_dict:
+                            parsed_materials = parse_materials(materials_dict)
+                            for eid in from_entities:
+                                if eid not in to_entities and eid not in diff_entities:
+                                    swapped = swap_material(eid, parsed_materials)
+                                    if swapped and swapped in to_entities:
+                                        entity_ids.add(eid)
+
+                        unhandled = (set(from_entities) - to_entities) - entity_ids
+                        if unhandled:
+                            print(f"Warning: {filename} has unhandled new entities: {sorted(unhandled)}")
                         
                     # Extract items that have a custom_model_data number assigned —
                     # these are genuinely new items, not just vanilla renames
@@ -152,14 +236,15 @@ def fetch_json(url):
     with urllib.request.urlopen(req) as r:
         return json.loads(r.read().decode('utf-8'))
 
-def resolve_mojang_version(version_str):
+def resolve_mojang_version(version_str, manifest=None):
     """Locates the metadata URL for the target Mojang version.
     
-    Matches the resolved MAX_VERSION (e.g. '26.3') against the Mojang manifest,
+    Matches the target version (e.g. '26.3') against the Mojang manifest,
     first by exact ID, then by release prefix, then by snapshot prefix.
     """
-    print("Fetching Mojang version manifest...")
-    manifest = fetch_json(VERSION_MANIFEST_URL)
+    if manifest is None:
+        print("Fetching Mojang version manifest...")
+        manifest = fetch_json(VERSION_MANIFEST_URL)
     
     # Exact match first
     for v in manifest['versions']:
@@ -195,6 +280,27 @@ def extract_en_us(client_jar_url):
     with zipfile.ZipFile(io.BytesIO(jar_data)) as z:
         with z.open('assets/minecraft/lang/en_us.json') as f:
             return json.loads(f.read().decode('utf-8'))
+
+def load_en_us(version_id, version_meta, cache_dir):
+    """Loads en_us.json for a Mojang version from cache or its client JAR."""
+    en_us_cache = cache_dir / version_id / "en_us.json"
+    if en_us_cache.exists():
+        try:
+            with open(en_us_cache, 'r', encoding='utf-8') as f:
+                return json.load(f)
+        except Exception:
+            pass
+
+    try:
+        client_jar_url = version_meta['downloads']['client']['url']
+        en_us_translations = extract_en_us(client_jar_url)
+        en_us_cache.parent.mkdir(parents=True, exist_ok=True)
+        with open(en_us_cache, 'w', encoding='utf-8') as f:
+            json.dump(en_us_translations, f, ensure_ascii=False)
+        return en_us_translations
+    except Exception as e:
+        print(f"Warning: Could not fetch/extract en_us.json for {version_id}: {e}")
+        return {}
 
 def download_lang_file(lang_key, obj_info, version_id, cache_dir):
     """Downloads a single translation file from Mojang CDN, or returns from cache."""
@@ -288,7 +394,7 @@ def format_music_disc(item_id, disc_prefix, translations, lang_code):
         
     return entries
 
-def map_and_write_root(project_root, item_ids, entity_ids, langs_data):
+def map_and_write_root(project_root, item_ids, entity_ids, langs_data, extra_keys=()):
     """Maps items/entities and writes translations to root assets/minecraft/lang/."""
     output_dir = project_root / "assets" / "minecraft" / "lang"
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -299,15 +405,11 @@ def map_and_write_root(project_root, item_ids, entity_ids, langs_data):
     for lang_code, translations in langs_data.items():
         mapped = {}
         
-        # Dennis painting was introduced in 1.21.7/1.21.9
-        for pk in ["painting.minecraft.dennis.title", "painting.minecraft.dennis.author"]:
-            if pk in translations:
-                mapped[pk] = translations[pk]
-
-        # Biomes introduced between 1.21.4 and 26.3 (used by 3rd-party mods and minimaps)
-        for bk in ["biome.minecraft.dappled_forest", "biome.minecraft.sulfur_caves"]:
-            if bk in translations:
-                mapped[bk] = translations[bk]
+        # Extra non-item/non-entity keys discovered between MIN_VERSION and MAX_VERSION
+        # (paintings and biomes)
+        for ek in extra_keys:
+            if ek in translations:
+                mapped[ek] = translations[ek]
 
         # Discover camp map variants from translations (e.g. filled_map.birch_forest_camp_map -> birch_forest_camp_map)
         camp_map_ids = set()
@@ -403,33 +505,33 @@ def main():
     
     # 2. Retrieve Mojang version details and assets
     print("\n--- Phase 2: Resolving Mojang Translations ---")
-    version_id, version_url = resolve_mojang_version(resolved_max_ver)
+    print("Fetching Mojang version manifest...")
+    manifest = fetch_json(VERSION_MANIFEST_URL)
+
+    version_id, version_url = resolve_mojang_version(resolved_max_ver, manifest=manifest)
     print(f"Resolved Mojang translation source version: {version_id}")
-    
     version_meta = fetch_json(version_url)
+
+    min_version_id, min_version_url = resolve_mojang_version(min_ver, manifest=manifest)
+    print(f"Resolved Mojang baseline version: {min_version_id}")
+    min_version_meta = fetch_json(min_version_url)
     
     # Download all translations (English from JAR, others from CDN)
     langs_data = {}
     
     # A. English (en_us) from Client JAR or cache
-    en_us_cache = cache_dir / version_id / "en_us.json"
-    if en_us_cache.exists():
-        try:
-            with open(en_us_cache, 'r', encoding='utf-8') as f:
-                langs_data['en_us'] = json.load(f)
-        except Exception:
-            pass
-            
-    if 'en_us' not in langs_data:
-        try:
-            client_jar_url = version_meta['downloads']['client']['url']
-            en_us_translations = extract_en_us(client_jar_url)
-            langs_data['en_us'] = en_us_translations
-            en_us_cache.parent.mkdir(parents=True, exist_ok=True)
-            with open(en_us_cache, 'w', encoding='utf-8') as f:
-                json.dump(en_us_translations, f, ensure_ascii=False)
-        except Exception as e:
-            print(f"Warning: Could not fetch/extract en_us.json from client JAR: {e}")
+    max_en_us = load_en_us(version_id, version_meta, cache_dir)
+    if max_en_us:
+        langs_data['en_us'] = max_en_us
+
+    min_en_us = load_en_us(min_version_id, min_version_meta, cache_dir)
+    if max_en_us and min_en_us:
+        new_paintings = sorted(k for k in max_en_us if k.startswith("painting.minecraft.") and k not in min_en_us)
+        new_biomes = sorted(k for k in max_en_us if k.startswith("biome.minecraft.") and k not in min_en_us)
+        extra_keys = new_paintings + new_biomes
+        print(f"Discovered {len(new_paintings)} painting keys and {len(new_biomes)} biome keys between {min_version_id} and {version_id}.")
+    else:
+        extra_keys = []
         
     # B. Other languages from asset index
     asset_index_url = version_meta['assetIndex']['url']
@@ -440,7 +542,7 @@ def main():
     
     # 3. Remap keys and write to root assets/minecraft/lang/
     print("\n--- Phase 3: Remapping & Writing to Root Lang Directory ---")
-    map_and_write_root(project_root, custom_model_data_ids, entity_ids, langs_data)
+    map_and_write_root(project_root, custom_model_data_ids, entity_ids, langs_data, extra_keys)
             
     print("\nGeneration process complete!")
 
