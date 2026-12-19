@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Dwapled woodz",
+    "biome.minecraft.ice_caves": "Wintr caevz",
     "biome.minecraft.sulfur_caves": "Mustard ceavz",
     "vb.item.abandoned_camp_map": "Abandond Camp map",
     "vb.item.acacia_shelf": "Acashuh Shelv",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Cattequin",
     "vb.entity.nautilus": "Wierd shrimp",
     "vb.entity.parched": "Dry Bonez",
+    "vb.entity.poplar_boat": "Pawpulr watr car",
+    "vb.entity.poplar_chest_boat": "Pawpulr Watr Car w/ Cat Box",
     "vb.entity.splash_potion": "Splashie poshun",
     "vb.entity.sulfur_cube": "Mustard schleim",
     "vb.entity.zombie_nautilus": "Zaumbilus"

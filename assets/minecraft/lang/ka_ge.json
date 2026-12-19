@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "დენისი",
     "painting.minecraft.dennis.author": "სარა ბოვინგი",
+    "painting.minecraft.dennis.title": "დენისი",
     "biome.minecraft.dappled_forest": "ღაღანა ტყე",
+    "biome.minecraft.ice_caves": "ყინულოვანი გამოქვაბულები",
     "biome.minecraft.sulfur_caves": "გოგირდის გამოქვაბულები",
     "vb.item.abandoned_camp_map": "მიტოვებული ბანაკის რუკა",
     "vb.item.acacia_shelf": "აკაციის თარო",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "მანეკენი",
     "vb.entity.nautilus": "ნაუტილუსი",
     "vb.entity.parched": "მზისნაჭამი",
+    "vb.entity.poplar_boat": "ვერხვის ნავი",
+    "vb.entity.poplar_chest_boat": "სკივრიანი ვერხვის ნავი",
     "vb.entity.splash_potion": "ფეთქებადი ხსნარი",
     "vb.entity.sulfur_cube": "გოგირდის კუბი",
     "vb.entity.zombie_nautilus": "ზომბი-ნაუტილუსი"

@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Krasiaty las",
+    "biome.minecraft.ice_caves": "Lodowe jaskinie",
     "biome.minecraft.sulfur_caves": "Szweflowe jaskinie",
     "vb.item.abandoned_camp_map": "Mapa do opuszczonego obozowiska",
     "vb.item.acacia_shelf": "Agacowo pōłka",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Kukła",
     "vb.entity.nautilus": "Łodzik",
     "vb.entity.parched": "Parszczok",
+    "vb.entity.poplar_boat": "Topolowo łōdka",
+    "vb.entity.poplar_chest_boat": "Topolowo łōdka ze kastlōm",
     "vb.entity.splash_potion": "Ciepany wywar",
     "vb.entity.sulfur_cube": "Szweflok",
     "vb.entity.zombie_nautilus": "Łodzik-umarlok"

@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Rotlaubwald",
+    "biome.minecraft.ice_caves": "Eishöhlen",
     "biome.minecraft.sulfur_caves": "Schwefelhöhlen",
     "vb.item.abandoned_camp_map": "Verlassenes-Lager-Karte",
     "vb.item.acacia_shelf": "Akazienholzregal",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Spielerpuppe",
     "vb.entity.nautilus": "Nautilus",
     "vb.entity.parched": "Vertrockneter",
+    "vb.entity.poplar_boat": "Pappelholzboot",
+    "vb.entity.poplar_chest_boat": "Pappelholztruhenboot",
     "vb.entity.splash_potion": "Wurftrank",
     "vb.entity.sulfur_cube": "Schwefelwürfel",
     "vb.entity.zombie_nautilus": "Zombienautilus"

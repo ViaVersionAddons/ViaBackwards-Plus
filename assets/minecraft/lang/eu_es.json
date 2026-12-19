@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Orbandun basoa",
+    "biome.minecraft.ice_caves": "Izotzezko kobazuloak",
     "biome.minecraft.sulfur_caves": "Sufrezko kobazuloak",
     "vb.item.abandoned_camp_map": "Kanpaleku abandonatuko mapa",
     "vb.item.acacia_shelf": "Akaziazko apala",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manikia",
     "vb.entity.nautilus": "Nautilusa",
     "vb.entity.parched": "Idorrekoa",
+    "vb.entity.poplar_boat": "Makalezko txalupa",
+    "vb.entity.poplar_chest_boat": "Makalezko txalupa kutxarekin",
     "vb.entity.splash_potion": "Edabe jaurtigarria",
     "vb.entity.sulfur_cube": "Sufrezko kuboa",
     "vb.entity.zombie_nautilus": "Zonbi-nautilusa"

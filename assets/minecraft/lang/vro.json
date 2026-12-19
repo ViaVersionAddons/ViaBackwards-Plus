@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Plakliganõ mõts",
+    "biome.minecraft.ice_caves": "Ijäkoobaq",
     "biome.minecraft.sulfur_caves": "Väävlikoobaq",
     "vb.item.abandoned_camp_map": "Maahajäet laagri kaart",
     "vb.item.acacia_shelf": "Akaatsiapuust riioľ",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Mannõkiin",
     "vb.entity.nautilus": "Laivakõnõ",
     "vb.entity.parched": "Kuiosk",
+    "vb.entity.poplar_boat": "Paplist loodsik",
+    "vb.entity.poplar_chest_boat": "Kirstuga paplist loodsik",
     "vb.entity.splash_potion": "Tsiukja nõiajuuk",
     "vb.entity.sulfur_cube": "Väävlikant",
     "vb.entity.zombie_nautilus": "Tsombi-laivakõnõ"

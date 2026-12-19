@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Деннис",
     "painting.minecraft.dennis.author": "Сара Бовинг",
+    "painting.minecraft.dennis.title": "Деннис",
     "biome.minecraft.dappled_forest": "Чӑпар вӑрман",
+    "biome.minecraft.ice_caves": "Пӑр хӑвӑлӗсем",
     "biome.minecraft.sulfur_caves": "Кӳкӗрт ҫӗр хӑвӑлӗсем",
     "vb.item.abandoned_camp_map": "Юхӑннӑ чатӑр картти",
     "vb.item.acacia_shelf": "Акаци ҫӳлӗк",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Манекен",
     "vb.entity.nautilus": "Наутилус",
     "vb.entity.parched": "Типшӗнчӗк",
+    "vb.entity.poplar_boat": "Тирек кимӗ",
+    "vb.entity.poplar_chest_boat": "Арчаллӑ тирек кимӗ",
     "vb.entity.splash_potion": "Сирпӗтмелли им",
     "vb.entity.sulfur_cube": "Кӳкӗрт кубӗ",
     "vb.entity.zombie_nautilus": "Зомби наутилус"

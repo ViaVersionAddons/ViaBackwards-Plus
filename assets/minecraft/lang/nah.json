@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Ēlōtik kwatitlan",
+    "biome.minecraft.ice_caves": "Seōstōktli",
     "biome.minecraft.sulfur_caves": "Tlekikistlālōstōktli",
     "vb.item.abandoned_camp_map": "Tlakāwalli kampamentohtlālīxnēskāyōtl",
     "vb.item.acacia_shelf": "Akasiahākōmitl",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manikih",
     "vb.entity.nautilus": "Naotiloh",
     "vb.entity.parched": "Tlakakaliwki",
+    "vb.entity.poplar_boat": "Xīkalkwawākalli",
+    "vb.entity.poplar_chest_boat": "Xīkalkwawākalli īka kwapetlakalli",
     "vb.entity.splash_potion": "Pahtli ahkomahkāwalōni",
     "vb.entity.sulfur_cube": "Tlekikistlāleh",
     "vb.entity.zombie_nautilus": "Kokōxki naotiloh"

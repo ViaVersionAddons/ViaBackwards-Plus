@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Pyll i njollosur",
+    "biome.minecraft.ice_caves": "Shpella të akullit",
     "biome.minecraft.sulfur_caves": "Shpella të squfurit",
     "vb.item.abandoned_camp_map": "Hartë e kampit të braktisur",
     "vb.item.acacia_shelf": "Raft akacie",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Model",
     "vb.entity.nautilus": "Nautilus",
     "vb.entity.parched": "Përcëlluari",
+    "vb.entity.poplar_boat": "Varkë plepi",
+    "vb.entity.poplar_chest_boat": "Varkë magazinimi plepi",
     "vb.entity.splash_potion": "Lëng që hidhet",
     "vb.entity.sulfur_cube": "Kub squfuri",
     "vb.entity.zombie_nautilus": "Nautilusi zombi"

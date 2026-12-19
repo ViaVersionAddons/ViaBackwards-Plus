@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Деннисъ",
     "painting.minecraft.dennis.author": "Сара Бовингъ",
+    "painting.minecraft.dennis.title": "Деннисъ",
     "biome.minecraft.dappled_forest": "Тополёвникъ",
+    "biome.minecraft.ice_caves": "Ледяныя пещеры",
     "biome.minecraft.sulfur_caves": "Сѣрныя пещеры",
     "vb.item.abandoned_camp_map": "Карта заброшеннаго лагеря",
     "vb.item.acacia_shelf": "Акаціевая полка",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Манекенъ",
     "vb.entity.nautilus": "Наутилусъ",
     "vb.entity.parched": "Пустынникъ",
+    "vb.entity.poplar_boat": "Тополевая лодка",
+    "vb.entity.poplar_chest_boat": "Тополевая грузовая лодка",
     "vb.entity.splash_potion": "Взрывное снадобье",
     "vb.entity.sulfur_cube": "Сѣрный кубъ",
     "vb.entity.zombie_nautilus": "Наутилусъ-мертвецъ"

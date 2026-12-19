@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dionysius",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dionysius",
     "biome.minecraft.dappled_forest": "Silva maculosa",
+    "biome.minecraft.ice_caves": "Speluncae glaciales",
     "biome.minecraft.sulfur_caves": "Speluncae sulphurosae",
     "vb.item.abandoned_camp_map": "Charta ad castra deserta",
     "vb.item.acacia_shelf": "Pegma acaciae",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Figura",
     "vb.entity.nautilus": "Nautilus",
     "vb.entity.parched": "Torridus",
+    "vb.entity.poplar_boat": "Ratis populea",
+    "vb.entity.poplar_chest_boat": "Ratis populea cum cista",
     "vb.entity.splash_potion": "Potio aspergens",
     "vb.entity.sulfur_cube": "Cubus sulphuris",
     "vb.entity.zombie_nautilus": "Nautilus resurrectus"

@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Buukan Colorido",
+    "biome.minecraft.ice_caves": "Cueva de Hielo",
     "biome.minecraft.sulfur_caves": "Cueva de Azufre",
     "vb.item.abandoned_camp_map": "Mapa de Campo Abandonao",
     "vb.item.acacia_shelf": "Paga-paga de Acacia",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Mannequin",
     "vb.entity.nautilus": "Nautilo",
     "vb.entity.parched": "Esqueletizao",
+    "vb.entity.poplar_boat": "Baroto de Alamo",
+    "vb.entity.poplar_chest_boat": "Baroto de Alamo con Baul",
     "vb.entity.splash_potion": "Pocion Botada",
     "vb.entity.sulfur_cube": "Masa de Azufre",
     "vb.entity.zombie_nautilus": "Zombi Nautilo"

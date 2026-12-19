@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Դեննիս",
     "painting.minecraft.dennis.author": "Սառա Բովինգ",
+    "painting.minecraft.dennis.title": "Դեննիս",
     "biome.minecraft.dappled_forest": "Խայտաբղետ անտառ",
+    "biome.minecraft.ice_caves": "Սառցե քարայր",
     "biome.minecraft.sulfur_caves": "Ծծմբային քարանձավեր",
     "vb.item.abandoned_camp_map": "Լքված ճամբարի քարտեզ",
     "vb.item.acacia_shelf": "Ակացիայի դարակ",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Մանեկեն",
     "vb.entity.nautilus": "Նաուտիլուս",
     "vb.entity.parched": "Չորացած",
+    "vb.entity.poplar_boat": "Բարդուց նավակ",
+    "vb.entity.poplar_chest_boat": "Բեռնատար նավակ բարդուց",
     "vb.entity.splash_potion": "Պայթուցիկ թուրմ",
     "vb.entity.sulfur_cube": "Ծծմբե խորանարդ",
     "vb.entity.zombie_nautilus": "զոմբի Նաուտիլուս"

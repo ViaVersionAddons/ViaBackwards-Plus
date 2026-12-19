@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Дэніс",
     "painting.minecraft.dennis.author": "Сара Бовінг",
+    "painting.minecraft.dennis.title": "Дэніс",
     "biome.minecraft.dappled_forest": "Пярэсты лес",
+    "biome.minecraft.ice_caves": "Ледзяныя пячоры",
     "biome.minecraft.sulfur_caves": "Серныя пячоры",
     "vb.item.abandoned_camp_map": "Карта да пакінутага лагера",
     "vb.item.acacia_shelf": "Паліца з акацыі",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Манекен",
     "vb.entity.nautilus": "Наўтылус",
     "vb.entity.parched": "Сухляк",
+    "vb.entity.poplar_boat": "Таполевы човен",
+    "vb.entity.poplar_chest_boat": "Таполевы човен з куфрам",
     "vb.entity.splash_potion": "Выбуховае зелле",
     "vb.entity.sulfur_cube": "Серны куб",
     "vb.entity.zombie_nautilus": "Наўтылус-мярцвяк"

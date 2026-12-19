@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Viesca tardiega",
+    "biome.minecraft.ice_caves": "Coviyos helaos",
     "biome.minecraft.sulfur_caves": "Sopláu d'azufri",
     "vb.item.abandoned_camp_map": "Mapa de campamentu desdejáu",
     "vb.item.acacia_shelf": "Balda d'acaciu",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Maniquí",
     "vb.entity.nautilus": "Nautilu",
     "vb.entity.parched": "Desiquíu",
+    "vb.entity.poplar_boat": "Barcu de chopu",
+    "vb.entity.poplar_chest_boat": "Barcu de chopu con baúl",
     "vb.entity.splash_potion": "Berbaju arrujaízu",
     "vb.entity.sulfur_cube": "Cubu d'azufri",
     "vb.entity.zombie_nautilus": "Nautilu zombi"

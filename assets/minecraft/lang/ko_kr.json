@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "얼룩덜룩한 숲",
+    "biome.minecraft.ice_caves": "얼음 동굴",
     "biome.minecraft.sulfur_caves": "유황 동굴",
     "vb.item.abandoned_camp_map": "버려진 야영지 지도",
     "vb.item.acacia_shelf": "아카시아나무 선반",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "마네킹",
     "vb.entity.nautilus": "앵무조개",
     "vb.entity.parched": "파치트",
+    "vb.entity.poplar_boat": "포플러나무 보트",
+    "vb.entity.poplar_chest_boat": "상자가 실린 포플러나무 보트",
     "vb.entity.splash_potion": "투척용 물약",
     "vb.entity.sulfur_cube": "유황 큐브",
     "vb.entity.zombie_nautilus": "좀비 앵무조개"

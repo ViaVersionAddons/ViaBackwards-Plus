@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "دينيس",
     "painting.minecraft.dennis.author": "سارا بوۏيڠ‌ݢ",
+    "painting.minecraft.dennis.title": "دينيس",
     "biome.minecraft.dappled_forest": "هوتن برتلاو",
+    "biome.minecraft.ice_caves": "ݢوا اٴيس",
     "biome.minecraft.sulfur_caves": "ݢوا بليرڠ",
     "vb.item.abandoned_camp_map": "ڤتا خيمه تربيار",
     "vb.item.acacia_shelf": "رق اکاسيا",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "ڤاتوڠ ڤماٴين",
     "vb.entity.nautilus": "ݢيڠݢيڠ",
     "vb.entity.parched": "کريڠن",
+    "vb.entity.poplar_boat": "سمڤن ڤوڤلار",
+    "vb.entity.poplar_chest_boat": "سمڤن ڤوڤلار دڠن ڤتي",
     "vb.entity.splash_potion": "ڤوشن ڤرچيقن",
     "vb.entity.sulfur_cube": "کيوب بليرڠ",
     "vb.entity.zombie_nautilus": "ݢيڠݢيڠ زومبي"

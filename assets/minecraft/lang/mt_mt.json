@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Masġar Imtikkek",
+    "biome.minecraft.ice_caves": "Għerien tas-Silġ",
     "biome.minecraft.sulfur_caves": "Għerien tal-Kubrit",
     "vb.item.abandoned_camp_map": "Mappa ta' Kamp Mitluq",
     "vb.item.acacia_shelf": "Xkaffa tal-Akaċja",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manikin",
     "vb.entity.nautilus": "Nawtilu",
     "vb.entity.parched": "Għatxan",
+    "vb.entity.poplar_boat": "Dgħajsa tal-Luq",
+    "vb.entity.poplar_chest_boat": "Dgħajsa tal-Luq b'Senduq",
     "vb.entity.splash_potion": "Taħlita Waddaba",
     "vb.entity.sulfur_cube": "Kubu tal-Kubrit",
     "vb.entity.zombie_nautilus": "Żnawtilu"

@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Prošarana šuma",
+    "biome.minecraft.ice_caves": "Ledene spilje",
     "biome.minecraft.sulfur_caves": "Sumporne spilje",
     "vb.item.abandoned_camp_map": "Karta napuštenoga logora",
     "vb.item.acacia_shelf": "Polica od akacije",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Lutka",
     "vb.entity.nautilus": "Nautilus",
     "vb.entity.parched": "Pustinjski kostur",
+    "vb.entity.poplar_boat": "Čamac od topole",
+    "vb.entity.poplar_chest_boat": "Čamac od topole sa škrinjom",
     "vb.entity.splash_potion": "Prskajući napitak",
     "vb.entity.sulfur_cube": "Sumporna kocka",
     "vb.entity.zombie_nautilus": "Zombi nautilus"

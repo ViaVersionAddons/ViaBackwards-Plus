@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Thí jíi nthàálamo",
+    "biome.minecraft.ice_caves": "Tjoꞌmá chrintha",
     "biome.minecraft.sulfur_caves": "Tjoꞌmá sulfuuro",
     "vb.item.abandoned_camp_map": "Maapa kampameento tsíkinthuꞌe",
     "vb.item.acacia_shelf": "Repiisa nthànchaꞌa",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Maniki",
     "vb.entity.nautilus": "Kunautiilo",
     "vb.entity.parched": "Xídeꞌen jinda",
+    "vb.entity.poplar_boat": "Nthàboote nthàálamo",
+    "vb.entity.poplar_chest_boat": "Nthàboote nthàálamo kuníxin nthàkajón",
     "vb.entity.splash_potion": "Xruan nchetjauxín ni",
     "vb.entity.sulfur_cube": "Kuthuchjìtjùn sulfuuro",
     "vb.entity.zombie_nautilus": "Kunautiilo kè niꞌi ba"

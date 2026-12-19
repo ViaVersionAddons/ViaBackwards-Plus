@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "de Sarah Bᴏᴇᴠɪɴɢ",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Bunta arbaro",
+    "biome.minecraft.ice_caves": "Glaciaj kavernoj",
     "biome.minecraft.sulfur_caves": "Sulfuraj kavernoj",
     "vb.item.abandoned_camp_map": "Mapo al forlasita tendo",
     "vb.item.acacia_shelf": "Akacia breto",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manekeno",
     "vb.entity.nautilus": "Naŭtilo",
     "vb.entity.parched": "Soifanto",
+    "vb.entity.poplar_boat": "Popla boato",
+    "vb.entity.poplar_chest_boat": "Popla boato kun kofro",
     "vb.entity.splash_potion": "Ŝpruca eliksiro",
     "vb.entity.sulfur_cube": "Sulfurkubo",
     "vb.entity.zombie_nautilus": "Zombia naŭtilo"

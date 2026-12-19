@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Ola‑bula örmon",
+    "biome.minecraft.ice_caves": "Muzli ğorlar",
     "biome.minecraft.sulfur_caves": "Oltingugurt ğorlari",
     "vb.item.abandoned_camp_map": "Taşlandiq lager xaritasi",
     "vb.item.acacia_shelf": "Akatsiya tokça",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Maneken",
     "vb.entity.nautilus": "Nautilus",
     "vb.entity.parched": "Taraşa",
+    "vb.entity.poplar_boat": "Terak qayiq",
+    "vb.entity.poplar_chest_boat": "Sandiqli terak qayiq",
     "vb.entity.splash_potion": "Portlovçi damlama",
     "vb.entity.sulfur_cube": "Oltingugurt kubi",
     "vb.entity.zombie_nautilus": "Zombi nautilus"

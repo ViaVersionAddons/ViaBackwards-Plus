@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Sarikulay na Kagubatan",
+    "biome.minecraft.ice_caves": "Guminaw na Yungib",
     "biome.minecraft.sulfur_caves": "Yungib ng Sangyawa",
     "vb.item.abandoned_camp_map": "Mapa ng Pinanawang Limpuyok",
     "vb.item.acacia_shelf": "Langil na Salansanan",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Maoy",
     "vb.entity.nautilus": "Lagan",
     "vb.entity.parched": "Nangatuyot",
+    "vb.entity.poplar_boat": "Alamong Bangka",
+    "vb.entity.poplar_chest_boat": "Alamong Bangkang may Kaban",
     "vb.entity.splash_potion": "Pansaboy na Gayuma",
     "vb.entity.sulfur_cube": "Buuking Sangyawa",
     "vb.entity.zombie_nautilus": "Lagang Maranhig"

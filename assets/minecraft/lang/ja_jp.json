@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "まだらな森",
+    "biome.minecraft.ice_caves": "氷の洞窟",
     "biome.minecraft.sulfur_caves": "硫黄の洞窟",
     "vb.item.abandoned_camp_map": "放棄されたキャンプの地図",
     "vb.item.acacia_shelf": "アカシアの棚",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "マネキン",
     "vb.entity.nautilus": "オウムガイ",
     "vb.entity.parched": "パーチド",
+    "vb.entity.poplar_boat": "ポプラのボート",
+    "vb.entity.poplar_chest_boat": "チェスト付きのポプラのボート",
     "vb.entity.splash_potion": "スプラッシュポーション",
     "vb.entity.sulfur_cube": "サルファーキューブ",
     "vb.entity.zombie_nautilus": "ゾンビオウムガイ"

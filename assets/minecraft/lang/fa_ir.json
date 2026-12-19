@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "دنیس",
     "painting.minecraft.dennis.author": "سارا بویینگ",
+    "painting.minecraft.dennis.title": "دنیس",
     "biome.minecraft.dappled_forest": "جنگل خال‌خال",
+    "biome.minecraft.ice_caves": "غارهای يخی",
     "biome.minecraft.sulfur_caves": "غار های گوگرد",
     "vb.item.abandoned_camp_map": "نقشه کمپ متروکه",
     "vb.item.acacia_shelf": "قفسه کتاب اقاقيا",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "مانکن",
     "vb.entity.nautilus": "ملوانک",
     "vb.entity.parched": "خشکيده",
+    "vb.entity.poplar_boat": "قايق سپيدار",
+    "vb.entity.poplar_chest_boat": "قايق سپيدار با صندوقچه",
     "vb.entity.splash_potion": "معجون پرتابی",
     "vb.entity.sulfur_cube": "مکعب گوگرد",
     "vb.entity.zombie_nautilus": "ملوانک زامبی"

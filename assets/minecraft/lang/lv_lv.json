@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Raibais mežs",
+    "biome.minecraft.ice_caves": "Ledus alas",
     "biome.minecraft.sulfur_caves": "Sēra alas",
     "vb.item.abandoned_camp_map": "Pamestās nometnes karte",
     "vb.item.acacia_shelf": "Akācijas plaukts",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manekens",
     "vb.entity.nautilus": "Nautils",
     "vb.entity.parched": "Izkaltušais",
+    "vb.entity.poplar_boat": "Papeles laiva",
+    "vb.entity.poplar_chest_boat": "Papeles laiva ar lādi",
     "vb.entity.splash_potion": "Šļakatu dzira",
     "vb.entity.sulfur_cube": "Sēra kubs",
     "vb.entity.zombie_nautilus": "Zombificēts nautils"

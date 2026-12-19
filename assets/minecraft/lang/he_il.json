@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "דניס",
     "painting.minecraft.dennis.author": "שרה בובינג",
+    "painting.minecraft.dennis.title": "דניס",
     "biome.minecraft.dappled_forest": "יער מנומר",
+    "biome.minecraft.ice_caves": "מערות קרח",
     "biome.minecraft.sulfur_caves": "מערות גופרית",
     "vb.item.abandoned_camp_map": "מפת מחנה נטוש",
     "vb.item.acacia_shelf": "מדף שיטה",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "בובה",
     "vb.entity.nautilus": "שייטן",
     "vb.entity.parched": "מיובש",
+    "vb.entity.poplar_boat": "סירת צפצפה",
+    "vb.entity.poplar_chest_boat": "סירת צפצפה עם תיבה",
     "vb.entity.splash_potion": "שיקוי התזה",
     "vb.entity.sulfur_cube": "קוביית גופרית",
     "vb.entity.zombie_nautilus": "שייטן זומבי"

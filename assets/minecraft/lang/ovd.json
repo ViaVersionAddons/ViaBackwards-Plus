@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Brokig skog",
+    "biome.minecraft.ice_caves": "Isgrottor",
     "biome.minecraft.sulfur_caves": "Svavelgrottor",
     "vb.item.abandoned_camp_map": "Karta över övergiven lägerplats",
     "vb.item.acacia_shelf": "Akaciahylla",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Spelarmodell",
     "vb.entity.nautilus": "Pärlbåt",
     "vb.entity.parched": "Uttorkat skelett",
+    "vb.entity.poplar_boat": "Poppelbåt",
+    "vb.entity.poplar_chest_boat": "Poppelbåt med kista",
     "vb.entity.splash_potion": "Kastbar brygd",
     "vb.entity.sulfur_cube": "Svavelkub",
     "vb.entity.zombie_nautilus": "Zombiepärlbåt"

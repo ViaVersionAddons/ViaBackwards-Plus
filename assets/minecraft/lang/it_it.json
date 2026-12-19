@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Foresta ambrata",
+    "biome.minecraft.ice_caves": "Caverne di ghiaccio",
     "biome.minecraft.sulfur_caves": "Caverne di zolfo",
     "vb.item.abandoned_camp_map": "Mappa per accampamento",
     "vb.item.acacia_shelf": "Scaffale di acacia",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manichino",
     "vb.entity.nautilus": "Nautilo",
     "vb.entity.parched": "Ossecco",
+    "vb.entity.poplar_boat": "Barca di pioppo",
+    "vb.entity.poplar_chest_boat": "Barca di pioppo con baule",
     "vb.entity.splash_potion": "Pozione da lancio",
     "vb.entity.sulfur_cube": "Cubo di zolfo",
     "vb.entity.zombie_nautilus": "Nautilo zombi"

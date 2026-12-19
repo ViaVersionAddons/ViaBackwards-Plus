@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "poplu ricfoi",
+    "biome.minecraft.ice_caves": "bisli kevna",
     "biome.minecraft.sulfur_caves": "sliri kevna",
     "vb.item.abandoned_camp_map": "Abandoned Camp Map",
     "vb.item.acacia_shelf": ".atkaciia kajna",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Mannequin",
     "vb.entity.nautilus": "cakyjaktu",
     "vb.entity.parched": "Parched",
+    "vb.entity.poplar_boat": "poplu bloti",
+    "vb.entity.poplar_chest_boat": "poplu bloti joi vasru",
     "vb.entity.splash_potion": "selre'o mafsodva",
     "vb.entity.sulfur_cube": "slirykubli",
     "vb.entity.zombie_nautilus": "Zombie Nautilus"

@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Alas Dlemok",
+    "biome.minecraft.ice_caves": "Guwa Ès",
     "biome.minecraft.sulfur_caves": "Guwa Wlirang",
     "vb.item.abandoned_camp_map": "Petha Pakuwon Suwung",
     "vb.item.acacia_shelf": "Rak Pilang",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Golèkan",
     "vb.entity.nautilus": "Kerang Soklé",
     "vb.entity.parched": "Pinijrangking",
+    "vb.entity.poplar_boat": "Prau Populir",
+    "vb.entity.poplar_chest_boat": "Prau Populir karo Pethi",
     "vb.entity.splash_potion": "Racikan Nyiprat",
     "vb.entity.sulfur_cube": "Yiyid Wlirang",
     "vb.entity.zombie_nautilus": "Kerang Soklé Wedhon"

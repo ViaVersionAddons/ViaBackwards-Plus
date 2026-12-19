@@ -1,7 +1,8 @@
 {
-    "painting.minecraft.dennis.title": "Dennis",
     "painting.minecraft.dennis.author": "Sarah Boeving",
+    "painting.minecraft.dennis.title": "Dennis",
     "biome.minecraft.dappled_forest": "Bòsc moscalhat",
+    "biome.minecraft.ice_caves": "Baumas de glaç",
     "biome.minecraft.sulfur_caves": "Baumas de solpre",
     "vb.item.abandoned_camp_map": "Mapa del camp abandonat",
     "vb.item.acacia_shelf": "Estaudèla en cacièr",
@@ -334,6 +335,8 @@
     "vb.entity.mannequin": "Manequin",
     "vb.entity.nautilus": "Nautile",
     "vb.entity.parched": "Assecat",
+    "vb.entity.poplar_boat": "Batèl en pibol",
+    "vb.entity.poplar_chest_boat": "Batèl en pibol amb còfre",
     "vb.entity.splash_potion": "Pocion getabla",
     "vb.entity.sulfur_cube": "Cube de solpre",
     "vb.entity.zombie_nautilus": "Nautile zòmbi"
